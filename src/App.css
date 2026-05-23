@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+  font-family: serif, sans-serif;
+  background: #f6eeee;
+}
+
+/* MAIN APP */
+
+.app {
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #5c0a0a;
+
+  padding: 18px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+/* LINKS */
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+
+  padding: 10px 16px;
+
+  border-radius: 8px;
+
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+
+.nav-links a:hover {
+  background: #8b1c1c;
+}
+
+/* CONTENT AREA */
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding-top: 80px;
+}
+
+/* PAGE CARD */
+
+.page-card {
+  background: white;
+
+  width: 500px;
+
+  padding: 40px;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+
+  border-top: 8px solid #5c0a0a;
+}
+
+/* PAGE TITLE */
+
+.page-card h2 {
+  color: #5c0a0a;
+
+  margin-bottom: 20px;
+
+  font-size: 32px;
+}
+
+/* PARAGRAPH */
+
+.page-card p {
+  color: #555;
+
+  font-size: 18px;
+
+  line-height: 1.6;
+}
